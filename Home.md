@@ -19,7 +19,7 @@
 
 To enable Tailor analysis, add the following to your `.codeclimate.yml` configuration file:
 
-```
+```yaml
 engines:
   tailor:
     enabled: true
