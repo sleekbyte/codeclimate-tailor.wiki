@@ -13,7 +13,7 @@
 
 **Categories:** Style, Bug Risk, Complexity
 
-**Tailor Version:** 0.8.1
+**Tailor Version:** 0.9.0
 
 ### Enable the Engine
 
